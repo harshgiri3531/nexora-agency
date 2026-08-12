@@ -12,7 +12,7 @@ The project is designed as a professional frontend development project demonstra
 
 🔗 **Live Website:** Coming Soon
 
-🔗 **GitHub Repository:** https://github.com/YOUR-USERNAME/nexora-agency
+🔗 **GitHub Repository:** https://github.com/harshgiri3531/nexora-agency
 
 ---
 
