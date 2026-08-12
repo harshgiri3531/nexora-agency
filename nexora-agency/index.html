@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NEXORA - Digital Agency</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#271901",
+                        "surface-container-highest": "#e4e2e4",
+                        "surface-variant": "#e4e2e4",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#bec6e0",
+                        "surface-container": "#f0edef",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#565e74",
+                        "inverse-surface": "#303032",
+                        "on-secondary-fixed-variant": "#003ea8",
+                        "surface-container-low": "#f6f3f5",
+                        "on-secondary-fixed": "#00174b",
+                        "secondary-fixed-dim": "#b4c5ff",
+                        "inverse-on-surface": "#f3f0f2",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#0051d5",
+                        "tertiary": "#000000",
+                        "secondary-container": "#316bf3",
+                        "outline-variant": "#c6c6cd",
+                        "on-secondary-container": "#fefcff",
+                        "surface-dim": "#dcd9db",
+                        "on-tertiary-fixed-variant": "#574425",
+                        "error": "#ba1a1a",
+                        "on-background": "#1b1b1d",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-container": "#98805d",
+                        "surface-bright": "#fcf8fa",
+                        "tertiary-container": "#271901",
+                        "surface": "#fcf8fa",
+                        "on-primary-container": "#7c839b",
+                        "tertiary-fixed": "#fcdeb5",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed": "#dae2fd",
+                        "surface-container-high": "#eae7e9",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#dec29a",
+                        "secondary-fixed": "#dbe1ff",
+                        "outline": "#76777d",
+                        "primary-fixed-dim": "#bec6e0",
+                        "on-primary-fixed": "#131b2e",
+                        "primary-container": "#131b2e",
+                        "on-surface-variant": "#45464d",
+                        "on-surface": "#1b1b1d",
+                        "background": "#fcf8fa",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "primary": "#000000"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "section-padding-lg": "120px",
+                        "gutter": "32px",
+                        "section-padding-md": "80px",
+                        "margin-mobile": "20px",
+                        "unit": "8px",
+                        "container-max": "1280px"
+                    },
+                    fontFamily: {
+                        "label-caps": ["Inter", "sans-serif"],
+                        "headline-md": ["Plus Jakarta Sans", "sans-serif"],
+                        "headline-sm": ["Plus Jakarta Sans", "sans-serif"],
+                        "body-lg": ["Inter", "sans-serif"],
+                        "display-lg": ["Plus Jakarta Sans", "sans-serif"],
+                        "display-lg-mobile": ["Plus Jakarta Sans", "sans-serif"],
+                        "body-md": ["Inter", "sans-serif"]
+                    },
+                    fontSize: {
+                        "label-caps": ["12px", { lineHeight: "1.0", letterSpacing: "0.05em", fontWeight: "600" }],
+                        "headline-md": ["36px", { lineHeight: "1.2", fontWeight: "700" }],
+                        "headline-sm": ["24px", { lineHeight: "1.3", fontWeight: "600" }],
+                        "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+                        "display-lg": ["64px", { lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "800" }],
+                        "display-lg-mobile": ["40px", { lineHeight: "1.2", letterSpacing: "-0.01em", fontWeight: "800" }],
+                        "body-md": ["16px", { lineHeight: "1.5", fontWeight: "400" }]
+                    },
+                    boxShadow: {
+                        'sm': '0 1px 3px rgba(15, 23, 42, 0.05)',
+                        'md': '0 10px 15px -3px rgba(15, 23, 42, 0.1)',
+                    }
+                }
+            }
+        }
+    </script>
+<link href="css/style.css" rel="stylesheet"/>
+
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-secondary/20 selection:text-secondary">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 h-20 backdrop-blur-md bg-surface/80 dark:bg-surface-container/80 shadow-sm transition-all duration-300">
+<div class="flex justify-between items-center px-gutter max-w-container-max mx-auto h-full">
+<a class="font-headline-sm text-headline-sm font-bold text-primary dark:text-primary-fixed tracking-tight hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-300" href="#">
+                NEXORA
+            </a>
+<div id="desktop-nav" class="hidden md:flex items-center gap-8">
+<a class="font-label-caps text-label-caps text-secondary dark:text-secondary-fixed border-b-2 border-secondary dark:border-secondary-fixed pb-1" href="#home">Home</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-300" href="#about">About</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-300" href="#services">Services</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-300" href="#portfolio">Portfolio</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-300" href="#contact">Contact</a>
+</div>
+<div id="mobile-menu" class="hidden md:hidden absolute top-20 left-0 w-full bg-surface shadow-md border-t border-surface-variant">
+<div class="flex flex-col px-6 py-5 gap-4">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary" href="#home">Home</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary" href="#about">About</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary" href="#services">Services</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary" href="#portfolio">Portfolio</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary" href="#contact">Contact</a>
+</div>
+</div>
+<a class="hidden md:inline-flex items-center justify-center bg-primary-container text-on-primary font-label-caps text-label-caps h-10 px-6 rounded-full hover:bg-secondary transition-colors duration-300 active:scale-95" href="#contact">
+                Let's Talk
+            </a>
+<button id="mobile-menu-button" aria-label="Open navigation menu" class="md:hidden text-on-surface hover:text-secondary transition-colors">
+<span class="material-symbols-outlined text-3xl" data-icon="menu">menu</span>
+</button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="pt-32 pb-section-padding-md md:py-section-padding-lg px-gutter max-w-container-max mx-auto min-h-screen flex items-center" id="home">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="space-y-8">
+<div class="inline-block px-4 py-2 bg-secondary/10 rounded-full">
+<span class="font-label-caps text-label-caps text-secondary tracking-widest uppercase">Digital Solutions Agency</span>
+</div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary tracking-tight">
+                        We Build Digital <span class="text-secondary">Experiences</span> That Grow Businesses.
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                        Transforming complex challenges into elegant, high-performance digital products. We partner with ambitious brands to shape the future.
+                    </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<a class="inline-flex items-center justify-center bg-primary text-on-primary font-body-md font-medium h-12 px-8 rounded-full hover:bg-secondary transition-colors duration-300 shadow-sm hover:shadow-md" href="#contact">
+                            Start a Project 
+                            <span class="material-symbols-outlined ml-2 text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<a class="inline-flex items-center justify-center bg-surface border border-outline-variant text-primary font-body-md font-medium h-12 px-8 rounded-full hover:bg-surface-container transition-colors duration-300" href="#portfolio">
+                            View Our Work
+                        </a>
+</div>
+<div class="grid grid-cols-3 gap-8 pt-8 border-t border-surface-variant mt-12">
+<div>
+<div class="font-headline-sm text-headline-sm text-primary">50+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant mt-1">Projects</div>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-primary">30+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant mt-1">Clients</div>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-primary">5+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant mt-1">Years Exp.</div>
+</div>
+</div>
+</div>
+<div class="relative h-[600px] w-full rounded-2xl bg-surface-container border border-outline-variant/30 overflow-hidden shadow-lg hidden md:block">
+<!-- Abstract Dashboard Mockup built with utility classes -->
+<div class="absolute inset-0 p-8 flex flex-col gap-6 bg-gradient-to-br from-surface to-surface-container-low">
+<!-- Mock Header -->
+<div class="flex justify-between items-center bg-surface-container-lowest p-4 rounded-xl shadow-sm">
+<div class="w-32 h-4 bg-surface-variant rounded-full"></div>
+<div class="flex gap-2">
+<div class="w-8 h-8 bg-secondary/20 rounded-full"></div>
+<div class="w-8 h-8 bg-surface-variant rounded-full"></div>
+</div>
+</div>
+<!-- Mock Content Area -->
+<div class="flex gap-6 h-full">
+<!-- Sidebar -->
+<div class="w-1/4 bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-4">
+<div class="w-full h-8 bg-surface-variant rounded-md"></div>
+<div class="w-3/4 h-4 bg-surface-variant rounded-md"></div>
+<div class="w-5/6 h-4 bg-surface-variant rounded-md"></div>
+<div class="w-4/5 h-4 bg-surface-variant rounded-md mt-auto"></div>
+</div>
+<!-- Main Panel -->
+<div class="w-3/4 flex flex-col gap-6">
+<!-- Chart Area -->
+<div class="h-1/2 bg-surface-container-lowest rounded-xl p-6 shadow-sm relative overflow-hidden">
+<div class="absolute bottom-0 left-0 w-full h-3/4 bg-gradient-to-t from-secondary/10 to-transparent"></div>
+<svg class="w-full h-full text-secondary" preserveaspectratio="none" viewbox="0 0 100 50">
+<path d="M0 50 L0 30 Q 15 40, 30 20 T 60 25 T 100 10 L100 50 Z" fill="currentColor" opacity="0.2"></path>
+<path d="M0 30 Q 15 40, 30 20 T 60 25 T 100 10" fill="none" stroke="currentColor" stroke-width="2"></path>
+</svg>
+</div>
+<!-- Cards Area -->
+<div class="h-1/2 flex gap-4">
+<div class="flex-1 bg-surface-container-lowest rounded-xl shadow-sm p-4">
+<div class="w-12 h-12 bg-secondary/10 rounded-lg mb-4"></div>
+<div class="w-full h-4 bg-surface-variant rounded-md mb-2"></div>
+<div class="w-2/3 h-4 bg-surface-variant rounded-md"></div>
+</div>
+<div class="flex-1 bg-surface-container-lowest rounded-xl shadow-sm p-4">
+<div class="w-12 h-12 bg-secondary/10 rounded-lg mb-4"></div>
+<div class="w-full h-4 bg-surface-variant rounded-md mb-2"></div>
+<div class="w-2/3 h-4 bg-surface-variant rounded-md"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Labels -->
+<div class="absolute top-1/4 -left-6 bg-surface-container-lowest px-4 py-2 rounded-lg shadow-md border border-outline-variant/20 font-label-caps text-label-caps text-primary flex items-center gap-2 transform -rotate-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Web Design
+                    </div>
+<div class="absolute bottom-1/3 -right-6 bg-surface-container-lowest px-4 py-2 rounded-lg shadow-md border border-outline-variant/20 font-label-caps text-label-caps text-primary flex items-center gap-2 transform rotate-3">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Development
+                    </div>
+<div class="absolute top-12 right-12 bg-surface-container-lowest px-4 py-2 rounded-lg shadow-md border border-outline-variant/20 font-label-caps text-label-caps text-primary flex items-center gap-2 transform rotate-1">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> Digital Growth
+                    </div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-section-padding-md md:py-section-padding-lg px-gutter bg-surface-container-low" id="about">
+<div class="max-w-container-max mx-auto grid md:grid-cols-2 gap-16 items-center">
+<div class="relative group">
+<div class="absolute inset-0 bg-secondary/5 transform -rotate-3 rounded-2xl transition-transform duration-500 group-hover:-rotate-6"></div>
+<img alt="Agency Team" class="relative z-10 w-full h-[600px] object-cover rounded-2xl shadow-md" data-alt="A professional team of digital designers and developers collaborating in a modern, bright, minimalist office setting with lots of natural light. High-end architectural office aesthetic, clean lines, premium corporate photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyzK9r0hujwocOCGG3ipP0ddXn_zB7JLJ6cjGs7Z5yyxtp8kd1HD_KnB6AOJAltYlxnf8ADDxcqqkPVVZ3xyqGRMpSoU_lSXWfrlGC-bJ8pikAhVC36_zVeN8srvBbXG4mEXb-KCbYBlW9x4x-To3Ul7eQ0jdTeTmlrS63p8SZ_5cg8O2AHnF1zt3Doz9nuAXVgDZhZvVMRhys3iglY9sNLVJS6SbalBSxuhT16-wjOYRnhgzdvh8DZA"/>
+</div>
+<div class="space-y-8">
+<h2 class="font-headline-md text-headline-md text-primary">
+                        We Turn Ideas Into Digital Experiences.
+                    </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                        NEXORA is a digital product agency that builds brands, platforms, and experiences that help businesses succeed in a digital-first world. We combine strategy, design, and engineering to deliver holistic solutions.
+                    </p>
+<div class="space-y-4 pt-4">
+<div class="bg-surface p-6 rounded-xl border border-surface-variant shadow-sm flex items-start gap-4 hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary" data-icon="palette">palette</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-[20px] font-semibold text-primary mb-2">Creative Design</h3>
+<p class="text-on-surface-variant font-body-md">We craft user-centric designs that are visually stunning and highly functional.</p>
+</div>
+</div>
+<div class="bg-surface p-6 rounded-xl border border-surface-variant shadow-sm flex items-start gap-4 hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary" data-icon="verified_user">verified_user</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-[20px] font-semibold text-primary mb-2">Reliable Engineering</h3>
+<p class="text-on-surface-variant font-body-md">Robust, scalable architecture built with cutting-edge technologies.</p>
+</div>
+</div>
+<div class="bg-surface p-6 rounded-xl border border-surface-variant shadow-sm flex items-start gap-4 hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary" data-icon="trending_up">trending_up</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-[20px] font-semibold text-primary mb-2">Result Driven</h3>
+<p class="text-on-surface-variant font-body-md">Focused on metrics that matter to deliver measurable business growth.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section (Bento Grid Style) -->
+<section class="py-section-padding-md md:py-section-padding-lg px-gutter max-w-container-max mx-auto" id="services">
+<div class="text-center mb-16 max-w-2xl mx-auto">
+<div class="font-label-caps text-label-caps text-secondary mb-4 tracking-widest uppercase">What We Do</div>
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Holistic Digital Services</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Comprehensive solutions designed to elevate your brand and streamline your operations.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Service 1 -->
+<div class="bg-surface border border-surface-variant p-10 rounded-2xl bento-hover transition-all duration-300 relative group overflow-hidden flex flex-col h-full">
+<div class="absolute top-0 right-0 p-8 font-display-lg text-surface-variant/50 group-hover:text-secondary/10 transition-colors z-0">01</div>
+<div class="relative z-10 flex-grow">
+<div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-secondary text-[28px]" data-icon="code">code</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Web Development</h3>
+<p class="font-body-md text-on-surface-variant mb-8">Custom, high-performance websites built with modern frameworks for optimal speed and scalability.</p>
+</div>
+<a class="inline-flex items-center text-secondary font-label-caps text-label-caps group-hover:underline mt-auto relative z-10" href="#">
+                        Learn More <span class="material-symbols-outlined ml-1 text-[16px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<!-- Service 2 -->
+<div class="bg-surface border border-surface-variant p-10 rounded-2xl bento-hover transition-all duration-300 relative group overflow-hidden flex flex-col h-full">
+<div class="absolute top-0 right-0 p-8 font-display-lg text-surface-variant/50 group-hover:text-secondary/10 transition-colors z-0">02</div>
+<div class="relative z-10 flex-grow">
+<div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-secondary text-[28px]" data-icon="design_services">design_services</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">UI/UX Design</h3>
+<p class="font-body-md text-on-surface-variant mb-8">Intuitive, engaging interfaces backed by rigorous user research and behavioral psychology.</p>
+</div>
+<a class="inline-flex items-center text-secondary font-label-caps text-label-caps group-hover:underline mt-auto relative z-10" href="#">
+                        Learn More <span class="material-symbols-outlined ml-1 text-[16px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<!-- Service 3 -->
+<div class="bg-surface border border-surface-variant p-10 rounded-2xl bento-hover transition-all duration-300 relative group overflow-hidden flex flex-col h-full">
+<div class="absolute top-0 right-0 p-8 font-display-lg text-surface-variant/50 group-hover:text-secondary/10 transition-colors z-0">03</div>
+<div class="relative z-10 flex-grow">
+<div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-secondary text-[28px]" data-icon="smartphone">smartphone</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Mobile Solutions</h3>
+<p class="font-body-md text-on-surface-variant mb-8">Native and cross-platform mobile applications designed for seamless user engagement.</p>
+</div>
+<a class="inline-flex items-center text-secondary font-label-caps text-label-caps group-hover:underline mt-auto relative z-10" href="#">
+                        Learn More <span class="material-symbols-outlined ml-1 text-[16px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<!-- Service 4 -->
+<div class="bg-surface border border-surface-variant p-10 rounded-2xl bento-hover transition-all duration-300 relative group overflow-hidden flex flex-col h-full">
+<div class="absolute top-0 right-0 p-8 font-display-lg text-surface-variant/50 group-hover:text-secondary/10 transition-colors z-0">04</div>
+<div class="relative z-10 flex-grow">
+<div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-secondary text-[28px]" data-icon="rocket_launch">rocket_launch</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Digital Growth</h3>
+<p class="font-body-md text-on-surface-variant mb-8">Data-driven marketing, SEO, and conversion optimization strategies to scale your reach.</p>
+</div>
+<a class="inline-flex items-center text-secondary font-label-caps text-label-caps group-hover:underline mt-auto relative z-10" href="#">
+                        Learn More <span class="material-symbols-outlined ml-1 text-[16px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Portfolio Section -->
+<section class="py-section-padding-md md:py-section-padding-lg px-gutter bg-surface-container-lowest" id="portfolio">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div>
+<div class="font-label-caps text-label-caps text-secondary mb-4 tracking-widest uppercase">Our Recent Work</div>
+<h2 class="font-headline-md text-headline-md text-primary">Selected Projects</h2>
+</div>
+<div class="flex flex-wrap gap-2">
+<button data-filter="all" class="portfolio-filter px-6 py-2 bg-primary text-on-primary rounded-full font-label-caps text-label-caps transition-colors">All</button>
+<button data-filter="websites" class="portfolio-filter px-6 py-2 bg-surface hover:bg-surface-variant border border-outline-variant text-on-surface rounded-full font-label-caps text-label-caps transition-colors">Websites</button>
+<button data-filter="uiux" class="portfolio-filter px-6 py-2 bg-surface hover:bg-surface-variant border border-outline-variant text-on-surface rounded-full font-label-caps text-label-caps transition-colors">UI/UX</button>
+<button data-filter="applications" class="portfolio-filter px-6 py-2 bg-surface hover:bg-surface-variant border border-outline-variant text-on-surface rounded-full font-label-caps text-label-caps transition-colors">Applications</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Project 1 -->
+<div class="group cursor-pointer portfolio-item" data-category="websites">
+<div class="overflow-hidden rounded-2xl mb-6 relative aspect-[4/3] bg-surface-variant shadow-sm">
+<img alt="E-Commerce Platform" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" data-alt="A clean, modern e-commerce platform homepage mockup displayed on a sleek laptop screen. Minimalist aesthetic, soft high-key lighting, featuring premium fashion products in a grid layout." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyu7dNaMZHG0yu-zV2gofAQeCRN9KExpVYBxA-V-YJ7BgbLevnNZK7cI-pqUFo0A2MmFc3j3U-6A5liYapSQycfiXICVqiocb6TZg4fRFkcBBqqI6Jd_mQwRF257Ub1nPwhnSQD4Om5eIOs8_UkYt1iXrv7q-UnMmA8V0EclO5HIfo3LrIctlVGAue8N0vboUqZxbgmijJBN5jLdTnFxfug4I4biOohTgRkR5NXas514aSA_ZFbHIC3Q"/>
+<div class="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+</div>
+<div class="font-label-caps text-label-caps text-secondary mb-2">Web Development</div>
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Nova E-Commerce</h3>
+</div>
+<!-- Project 2 -->
+<div class="group cursor-pointer portfolio-item" data-category="uiux">
+<div class="overflow-hidden rounded-2xl mb-6 relative aspect-[4/3] bg-surface-variant shadow-sm">
+<img alt="Fintech Dashboard" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" data-alt="A sophisticated fintech dashboard application shown on a large modern monitor. Dark mode UI with bright vibrant data visualization charts, clean typography, professional financial aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCe4L95xxguXBxYF-sAsCs6Jos3WbmT7FZt0UYX3SPgyaFc5idEODZM6veW75SdtGPB2IF7ucw-qO2zjXw5PcGfWDMOYGCMf5uOFC--IhrMV67aUzoNcueFl5rT2x7ZQ6rffJrXlspsQWBnhuKop_85BiYWzuxNqdhcahx_eYpt8DEoO9eUTP0dkeSp9_kBRiG1EbVARmgCGXRx_tdUKsVDXU__ODm0LcepgJsYd-4vZiK72J3m2l4glw"/>
+<div class="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+</div>
+<div class="font-label-caps text-label-caps text-secondary mb-2">UI/UX Design</div>
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Apex FinDash</h3>
+</div>
+<!-- Project 3 -->
+<div class="group cursor-pointer portfolio-item" data-category="websites">
+<div class="overflow-hidden rounded-2xl mb-6 relative aspect-[4/3] bg-surface-variant shadow-sm">
+<img alt="Restaurant Website" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" data-alt="A high-end restaurant website displayed on a tablet device. The site features full-bleed beautiful culinary photography, elegant serif typography overlaid, warm inviting lighting, luxurious feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA51K6LDzpJ8r27Voo6kgBlFLD1ueSqDDyT4QcU2zUW9yINpT7PLQNUDjwFKxsVJp94NraFCK2NOw9cKIREx0zXnbhsHA2UffwKF4oM8KEfTyk_cRSc7sU4gY9rLy2shYJ_orbZkXqlW9P_5GXe__iaagBdMtowRKpzbUYyH-8lEHy9bmOP83_glX2wwJRPB8DtIAQMLGrIpix7pv_M1PztY2cjrP_9ue2cwmHEzDNzpYjbOGSROBCo5Q"/>
+<div class="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+</div>
+<div class="font-label-caps text-label-caps text-secondary mb-2">Web Design</div>
+<h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-secondary transition-colors">Lumina Dining</h3>
+</div>
+</div>
+<div class="text-center mt-16">
+<a class="inline-flex items-center justify-center bg-surface border border-outline-variant text-primary font-body-md font-medium h-12 px-8 rounded-full hover:bg-surface-container transition-colors duration-300" href="#">
+                        View All Projects
+                    </a>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-padding-md md:py-section-padding-lg px-gutter max-w-container-max mx-auto" id="contact">
+<div class="grid md:grid-cols-2 gap-16 bg-surface-container-low rounded-3xl p-8 md:p-16 border border-outline-variant/30 shadow-sm">
+<div class="space-y-12">
+<div>
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Let's start a conversation.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">
+                            Ready to transform your digital presence? Reach out to discuss your next project.
+                        </p>
+</div>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 bg-surface rounded-full flex items-center justify-center shrink-0 border border-outline-variant shadow-sm">
+<span class="material-symbols-outlined text-primary" data-icon="mail">mail</span>
+</div>
+<div>
+<div class="font-label-caps text-label-caps text-on-surface-variant mb-1">Email Us</div>
+<a class="font-body-lg text-primary hover:text-secondary transition-colors font-medium" href="mailto:hello@nexora.com">hello@nexora.com</a>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 bg-surface rounded-full flex items-center justify-center shrink-0 border border-outline-variant shadow-sm">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+</div>
+<div>
+<div class="font-label-caps text-label-caps text-on-surface-variant mb-1">Visit Us</div>
+<address class="font-body-lg text-primary not-italic font-medium">
+                                    Noida, India<br/>
+                                    Tech Hub Sector
+                                </address>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface rounded-2xl p-8 shadow-sm border border-outline-variant/50 relative">
+<form id="contact-form" class="space-y-6" novalidate>
+<div>
+<label class="block font-label-caps text-label-caps text-primary mb-2" for="name">Full Name</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-secondary/50 focus:border-secondary transition-all text-body-md" id="name" placeholder="John Doe" type="text"/>
+</div>
+<div>
+<label class="block font-label-caps text-label-caps text-primary mb-2" for="email">Email Address</label>
+<!-- Simulating a validation state on focus -->
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-secondary/50 focus:border-secondary transition-all text-body-md" id="email" placeholder="john@company.com" type="email"/>
+</div>
+<div>
+<label class="block font-label-caps text-label-caps text-primary mb-2" for="subject">Subject</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-secondary/50 focus:border-secondary transition-all text-body-md" id="subject" placeholder="Project Inquiry" type="text"/>
+</div>
+<div>
+<label class="block font-label-caps text-label-caps text-primary mb-2" for="message">Message</label>
+<textarea class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-secondary/50 focus:border-secondary transition-all text-body-md resize-none" id="message" placeholder="Tell us about your project..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary font-body-md font-medium h-12 rounded-lg hover:bg-secondary transition-colors duration-300 flex items-center justify-center group" type="submit">
+                            Send Message 
+                            <span class="material-symbols-outlined ml-2 text-[18px] transform group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<p id="form-message" class="hidden text-sm mt-3"></p>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Component from JSON -->
+<footer class="bg-primary dark:bg-tertiary-container w-full py-section-padding-md">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="col-span-1 md:col-span-2 space-y-6">
+<a class="font-headline-md text-headline-md font-extrabold text-on-primary dark:text-on-tertiary-container tracking-tight" href="#">
+                    NEXORA
+                </a>
+<p class="font-body-md text-body-md text-outline-variant dark:text-on-tertiary-fixed-variant max-w-sm">
+                    We build digital experiences that empower businesses to grow and succeed in the modern digital landscape.
+                </p>
+<div class="flex gap-4 pt-2">
+<!-- Social icons using material symbols for layout -->
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-outline-variant hover:text-white hover:border-white transition-colors duration-300" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="language">language</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-outline-variant hover:text-white hover:border-white transition-colors duration-300" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="share">share</span>
+</a>
+</div>
+</div>
+<div class="col-span-1 flex flex-col gap-4">
+<h4 class="font-label-caps text-label-caps text-on-primary font-bold mb-2">Company</h4>
+<a class="font-body-md text-body-md text-outline-variant dark:text-on-tertiary-fixed-variant hover:text-white dark:hover:text-tertiary-fixed transition-colors duration-300" href="#">Home</a>
+<a class="font-body-md text-body-md text-outline-variant dark:text-on-tertiary-fixed-variant hover:text-white dark:hover:text-tertiary-fixed transition-colors duration-300" href="#">About</a>
+<a class="font-body-md text-body-md text-outline-variant dark:text-on-tertiary-fixed-variant hover:text-white dark:hover:text-tertiary-fixed transition-colors duration-300" href="#">Services</a>
+<a class="font-body-md text-body-md text-outline-variant dark:text-on-tertiary-fixed-variant hover:text-white dark:hover:text-tertiary-fixed transition-colors duration-300" href="#">Portfolio</a>
+<a class="font-body-md text-body-md text-outline-variant dark:text-on-tertiary-fixed-variant hover:text-white dark:hover:text-tertiary-fixed transition-colors duration-300" href="#">Contact</a>
+</div>
+<div class="col-span-1 flex flex-col gap-4">
+<h4 class="font-label-caps text-label-caps text-on-primary font-bold mb-2">Legal</h4>
+<a class="font-body-md text-body-md text-outline-variant dark:text-on-tertiary-fixed-variant hover:text-white dark:hover:text-tertiary-fixed transition-colors duration-300" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-outline-variant dark:text-on-tertiary-fixed-variant hover:text-white dark:hover:text-tertiary-fixed transition-colors duration-300" href="#">Terms of Service</a>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-gutter mt-16 pt-8 border-t border-outline-variant/30 flex flex-col md:flex-row justify-between items-center gap-4">
+<span class="font-body-md text-body-md text-outline-variant dark:text-on-tertiary-fixed-variant">
+                © 2026 NEXORA. All rights reserved.
+            </span>
+</div>
+</footer>
+<script src="js/script.js"></script>
+</body></html>
